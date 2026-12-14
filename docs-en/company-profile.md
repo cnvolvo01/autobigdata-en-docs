@@ -32,6 +32,7 @@ Our products are organized into the following data capabilities by business doma
 
 ### VIN & Model
 
+- [MIIT Product Announcement Database](miit-product-announcement-database.md)
 - [Passenger Vehicle Model Library](passenger-vehicle-model-library.md)
 - [VIN Model Lookup (High Precision)](vin-model-getmodelbyvin.md)
 
@@ -70,6 +71,7 @@ Our products are organized into the following data capabilities by business doma
 
 - [Accident Summary Mini](accident-summary-mini.md)
 - [Claims — Simple](claims-simple.md)
+- [Chexinmeng Claim Report](chexinmeng-claim-report.md)
 - [Claims Report (Detailed B)](insurance-report-by-vin.md)
 - [Largest Claim](largest-claim.md)
 - [CIECC Claim Report](ciecc-claim-report.md)

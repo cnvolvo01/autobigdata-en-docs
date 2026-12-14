@@ -1,6 +1,7 @@
 node_modules/
 .DS_Store
 reports/
-.vitepress/cache/
-.vitepress/dist/
+**/.vitepress/cache/
+**/.vitepress/dist/
+**/.vitepress/.temp/
 pnpm-workspace.yaml

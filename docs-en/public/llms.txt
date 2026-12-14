@@ -8,6 +8,7 @@
 
 ## VIN & Model
 
+- [MIIT Product Announcement Database](https://en.autobigdata.com/miit-product-announcement-database): "The automotive product announcement number is the announcement number issued by the Ministry of Industry and Information Technology (MIIT) for automotive products that meet access requirements."
 - [Passenger Vehicle Model Library](https://en.autobigdata.com/passenger-vehicle-model-library): "The passenger vehicle model library is a structured model-data platform covering sedans, SUVs, MPVs, and sports cars, including conventional fuel and new-energy passenger vehicles."
 - [VIN Model Lookup (High Precision) - GetModelByVIN](https://en.autobigdata.com/vin-model-getmodelbyvin): "Match brand, series, model, and configuration through the VIN to reduce manual data entry."
 
@@ -23,6 +24,7 @@
 - [Claims - Claimsdata_simple](https://en.autobigdata.com/claims-simple): "Judge whether a vehicle has obvious accident risk through simplified claims information."
 - [Claims Report - InsuranceReportByVIN](https://en.autobigdata.com/insurance-report-by-vin): "Obtain relatively complete insurance and claims records by VIN to support acquisition decisions."
 - [CIECC Claim Report](https://en.autobigdata.com/ciecc-claim-report): "Apply for a complete claim report before acquisition, replacement, and delivery."
+- [Chexinmeng Claim Report](https://en.autobigdata.com/chexinmeng-claim-report): "View a vehicle's claim time, loss parts, and payout information to assist vehicle-condition judgment."
 
 ## Vehicle Transfer & Condition
 

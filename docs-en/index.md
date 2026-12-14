@@ -15,6 +15,7 @@ All interfaces follow a unified **HTTPS + JSON** calling convention. You first o
 
 The base profile of a vehicle and its model, used to confirm model eligibility, identify the exact trim, and verify base vehicle parameters.
 
+- [MIIT Product Announcement Database](/miit-product-announcement-database): vehicle eligibility announcement numbers, including model, manufacturer, fuel type, body and engine parameters
 - [Passenger Vehicle Model Library](/passenger-vehicle-model-library): the brand / series / model year / trim mainline, including MSRP, powertrain, dimensions, range and other parameters
 - [VIN Model Lookup](/vin-model-getmodelbyvin): resolve the vehicle trim from a VIN (high precision)
 
@@ -34,6 +35,7 @@ A progressive chain from claim summary to full claim report, used as risk signal
 - [Claims — Simple](/claims-simple): simplified claims settlement query
 - [Claims Report](/insurance-report-by-vin): VIN-based insurance claim report
 - [CIECC Claim Report](/ciecc-claim-report): claim report from CIECC Saike Data (a center under the Ministry of Commerce)
+- [Chexinmeng Claim Report](/chexinmeng-claim-report): claims settlement data query
 
 ## Vehicle Transfer & Condition
 

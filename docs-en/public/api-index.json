@@ -1,7 +1,7 @@
 {
   "site": "AutoBigData Open Platform · Automotive Data API Documentation",
   "baseUrl": "https://en.autobigdata.com",
-  "count": 45,
+  "count": 47,
   "categories": [
     "VIN & Model",
     "Used Car Valuation",
@@ -167,11 +167,25 @@
       "description": "\"Judge vehicle age through the first registration date, supporting used car valuation and finance term review.\""
     },
     {
+      "title": "Chexinmeng Claim Report",
+      "category": "Accident & Claims",
+      "order": 6,
+      "url": "https://en.autobigdata.com/chexinmeng-claim-report",
+      "description": "\"View a vehicle's claim time, loss parts, and payout information to assist vehicle-condition judgment.\""
+    },
+    {
       "title": "Operating Vehicle Weekly Sales",
       "category": "New Car Sales Analysis",
       "order": 6,
       "url": "https://en.autobigdata.com/operating-vehicle-weekly-sales",
       "description": "\"Track new operating-vehicle additions and brand/type changes on a weekly basis.\""
+    },
+    {
+      "title": "MIIT Product Announcement Database",
+      "category": "VIN & Model",
+      "order": 101,
+      "url": "https://en.autobigdata.com/miit-product-announcement-database",
+      "description": "\"The automotive product announcement number is the announcement number issued by the Ministry of Industry and Information Technology (MIIT) for automotive products that meet access requirements.\""
     },
     {
       "title": "Passenger Vehicle Model Library",
