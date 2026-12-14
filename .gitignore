@@ -4,4 +4,3 @@ reports/
 **/.vitepress/cache/
 **/.vitepress/dist/
 **/.vitepress/.temp/
-pnpm-workspace.yaml
